@@ -1,0 +1,9 @@
+
+> my-profile@0.1.0 dev
+> next dev
+
+⚠ Port 3000 is in use by process 44359, using available port 3001 instead.
+▲ Next.js 16.2.3 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.0.5:3001
+✓ Ready in 1191ms
